@@ -345,3 +345,23 @@ p { margin: 0 0 1em; }
 .faq-item p { margin: 0 0 1.5rem; padding-right: 2.75rem; color: var(--muted); max-width: 64ch; }
 .faq-more { margin: 1.75rem 0 0; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { .faq-item summary::before, .faq-item summary::after { transition: none; } }
+
+/* Reviews service page (/reviews/), added on branch reviews-service */
+.rv-band { background: var(--white); border-top: 1px solid var(--neutral); border-bottom: 1px solid var(--neutral); }
+.rv-features { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1.25rem; }
+@media (min-width: 720px) { .rv-features { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .rv-features { grid-template-columns: repeat(3, 1fr); } }
+.rv-features li { background: var(--bg); border: 1px solid var(--neutral); border-radius: var(--radius-sm); padding: 1.5rem; }
+.rv-features h3 { font-size: 1.1rem; margin: 0 0 .5rem; color: var(--green-900); }
+.rv-features p { margin: 0; color: var(--muted); }
+.rv-tiers { display: grid; gap: 1.5rem; margin-top: 2.5rem; align-items: start; }
+@media (min-width: 960px) { .rv-tiers { grid-template-columns: repeat(3, 1fr); } }
+.rv-tier { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 2rem; }
+.rv-tier-main { border: 2px solid var(--green-900); }
+.rv-tier h3 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; margin: 0 0 .5rem; }
+.rv-price { color: var(--muted); margin: 0 0 1rem; }
+.rv-price span { font-family: var(--serif); font-size: 2.4rem; color: var(--green-900); font-weight: 600; margin-right: .25rem; }
+.rv-founding { background: #F3EFE2; border-left: 3px solid var(--gold); padding: .75rem 1rem; border-radius: 6px; font-size: .95rem; }
+.rv-note { margin: 2rem 0 0; max-width: var(--measure); color: var(--muted); font-size: .95rem; }
+.rv-rules { max-width: var(--measure); margin-top: 1.5rem; }
+.rv-intro .btn-row { margin-top: 1.75rem; }
